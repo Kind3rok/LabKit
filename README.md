@@ -1,5 +1,7 @@
 # LabKit
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_LabKit-2ea44f?style=for-the-badge)](https://kind3rok.github.io/LabKit/)
+
 Check a Word report against your department’s formatting rules, review the differences and download a corrected copy. LabKit runs in the browser and leaves the original document unchanged.
 
 **Version 0.2 · Russian interface · HTML, CSS and JavaScript**
